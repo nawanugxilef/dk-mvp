@@ -22,7 +22,7 @@ app.get("/", (req, res) => {
   res.json({ status: "ok", message: "Doorknock MVP API running" });
 });
 
-const PORT = 3001;
+const PORT = process.env.PORT || 3001;
 app.listen(PORT, () => {
   console.log(`✅ Backend running at http://localhost:${PORT}`);
   console.log(`   GET  /tasks/my?userId=3`);
